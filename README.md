@@ -21,8 +21,8 @@ This project is licensed under the MIT License - see the [LICENSE](./LICENSE) fi
 ### 🛠️ 설치 방법
 ```bash
 # 저장소 클론
-git clone https://github.com/YourUsername/exif-location-validator.git
-cd exif-location-validator
+git clone https://github.com/Liiiqueur/exif_location_validator.git
+cd exif_location_validator
 
 # 가상환경 생성 및 활성화
 python -m venv venv
@@ -62,8 +62,8 @@ This project helps you extract and visualize EXIF data from your photos, validat
 ### 🛠️ Installation
 ```bash
 # Clone the repo
-git clone https://github.com/YourUsername/exif-location-validator.git
-cd exif-location-validator
+git clone https://github.com/Liiiqueur/exif_location_validator.git
+cd exif_location_validator
 
 # Create and activate virtual environment
 python -m venv venv
