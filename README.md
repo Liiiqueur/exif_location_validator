@@ -43,7 +43,7 @@ python.exe main.py --gui
 4. 결과 탭에서 EXIF → 지도 → 보고서 확인!
 
 ### 📄 라이선스
-© 2025 Liiiqueur. 본 프로젝트의 모든 권리는 Liiiqueur에게 있습니다.
+이 프로젝트는 MIT License를 따릅니다. 전문은 [LICENSE](./LICENSE) 파일에 있습니다.
 
 ---
 
@@ -84,4 +84,4 @@ python.exe main.py --gui
 4. Explore results in **Image Info**, **Map**, and **Report** tabs!
 
 ### 📄 License
-© 2025 Liiiqueur. All rights reserved.
+This project is licensed under the MIT License - see the [LICENSE](./LICENSE) file for details.
